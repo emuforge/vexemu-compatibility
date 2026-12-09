@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "vexemu",
+  "system": "vectrex",
+  "system_name": "GCE Vectrex",
+  "about": "A GCE Vectrex emulator in Rust.",
+  "source": "emuforge/vexemu",
+  "docs": "/vexemu/",
+  "media": "/vexemu-compatibility/"
+}
